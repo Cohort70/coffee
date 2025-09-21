@@ -16,10 +16,6 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    /*padding-top: 1px;*/
-    /*border-top: 1px solid transparent;*/
-    /*padding-top: 134px;*/
-    /*box-sizing: border-box;*/
 }
 
 h1 {
@@ -31,17 +27,32 @@ h1 {
     /*margin-top: 133px;*/
 }
 
-.main > table {
-    padding: 0;
+.main {
+    position: relative;
 }
 
-.main td {
+.left, .right {
+    position: absolute;
+    top: 0;
+    width: 49%;
+}
+
+.left {
+    left: 0;
+}
+
+.right {
+    right: 0;
+}
+
+
+.left > div, .right > div {
     margin: 100px 0;
     border-bottom: 3px solid #e4bb97;
     padding-bottom: 60px;
 }
 
-.main td > h2 {
+.main div > h2 {
     font-weight: 800;
     font-size: 28px;
     text-align: center;
@@ -49,7 +60,7 @@ h1 {
     text-transform: uppercase;
 }
 
-.main td > p {
+.main div > p {
     font-size: 20px;
     color: #454; /* #445544 */
     text-align: justify;
@@ -58,7 +69,7 @@ h1 {
     line-height: 1.5;
 }
 
-.main td > a:link {
+.main div > a:link {
     text-decoration: none;
     font-weight: 700;
     text-transform: uppercase;
@@ -67,14 +78,14 @@ h1 {
     letter-spacing: 2px;
 }
 
-.main td > a:visited {
+.main div > a:visited {
     color: violet;
 }
 
-.main td > a:hover {
+.main div > a:hover {
     color: red;
 }
 
-.main td > a:active {
+.main div > a:active {
     color: yellow;
 }
